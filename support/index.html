@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Support · spinnywinny</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #000;
+    color: #e6e6e6;
+    font: 1.0625rem/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  .page { max-width: 40rem; margin: 0 auto; padding: 2rem 1.25rem 3rem; }
+  header { border-bottom: 1px solid #333; padding-bottom: 1rem; margin-bottom: 1.5rem; }
+  .name { font-weight: 600; letter-spacing: 0.02em; color: #fff; margin: 0; }
+  .name a { color: #fff; text-decoration: none; }
+  nav ul { list-style: none; margin: 0.5rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; }
+  h1 { color: #fff; font-size: 1.75rem; line-height: 1.25; font-weight: 600; margin: 0 0 0.25rem; }
+  h2 { color: #fff; font-size: 1.15rem; font-weight: 600; margin: 2rem 0 0.5rem; }
+  h3 { color: #fff; font-size: 1rem; font-weight: 600; margin: 1.25rem 0 0.25rem; }
+  p, ul { margin: 0 0 1rem; }
+  li { margin-bottom: 0.35rem; }
+  .lede { color: #c8c8c8; }
+  .contact { border: 1px solid #333; border-radius: 0.75rem; padding: 1rem 1.25rem; margin: 1.5rem 0; }
+  .contact h2 { margin-top: 0; }
+  .contact p { margin: 0 0 0.5rem; }
+  .contact p:last-child { margin: 0; }
+  a { color: #ff9f1a; text-decoration: underline; text-underline-offset: 0.15em; }
+  a:focus-visible { outline: 2px solid #ff9f1a; outline-offset: 3px; border-radius: 2px; }
+  a[aria-current="page"] { color: #fff; text-decoration: none; }
+  footer { border-top: 1px solid #333; margin-top: 2.5rem; padding-top: 1rem; color: #a6a6a6; font-size: 0.9375rem; }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <p class="name"><a href="../">spinnywinny</a></p>
+    <nav aria-label="Pages">
+      <ul>
+        <li><a href="../support/" aria-current="page">Support</a></li>
+        <li><a href="../privacy/">Privacy</a></li>
+        <li><a href="../terms/">Terms</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Support</h1>
+    <p class="lede">spinnywinny is a free currency converter for iPhone. Two glass rings choose the currencies and two steel scales set the amounts.</p>
+
+    <section class="contact" aria-labelledby="contact">
+      <h2 id="contact">Contact</h2>
+      <p>Ask a question, report a problem or suggest something on the public issue tracker: <a href="https://github.com/J3Dynamics/spinnywinny/issues">github.com/J3Dynamics/spinnywinny/issues</a>. Choose &ldquo;New issue&rdquo;. You need a free GitHub account to post.</p>
+      <p>It helps to include your iPhone model, your iOS version and what you were doing when the problem happened. Everything on the tracker is public, so please leave out anything personal.</p>
+    </section>
+
+    <h2>How it works</h2>
+
+    <h3>Choosing currencies</h3>
+    <p>The outer ring is the currency you have; the inner ring is the currency you want. Drag a ring around the centre to turn it; it clicks at each currency. Flick it and it keeps turning until it settles. Tap a currency code on a ring to jump straight to it.</p>
+
+    <h3>Swapping</h3>
+    <p>Tap the round button in the centre to swap the two currencies. The number on top stays on top, in the new top currency.</p>
+
+    <h3>Setting an amount</h3>
+    <p>Drag the steel scale above the top amount left or right to step through 1, 2, 5, 10, 20, 50 and up. The scale below the bottom amount does the same for the amount you want, and the top amount is worked out from it. For an exact figure, tap either amount and type it, then tap the black background to finish.</p>
+
+    <h3>The settings page</h3>
+    <p>Press and hold the centre button for about half a second. The settings page lists every currency the app supports: tap one to put it on the rings or take it off. The rings hold between 2 and 13 currencies. With VoiceOver, use the centre button&rsquo;s Settings action.</p>
+    <p>The small slider icon at the top of the settings page opens the feel settings: haptic strengths, tick volume, how quickly the rings and scales slow down, how far a flicked scale travels and how much the scales curve. Reset restores the defaults.</p>
+    <p>The bottom of the settings page shows where the rates come from and links to this page and the privacy policy. To close the settings page, tap the close mark, or swipe down.</p>
+
+    <h2>Questions</h2>
+
+    <h3>Where do the rates come from?</h3>
+    <p>From <a href="https://frankfurter.dev">Frankfurter</a>, which combines reference rates published by central banks and other official sources. They are indicative mid-market rates, not the rate a bank, card or exchange counter will give you, and not a quote or financial advice. spinnywinny does not exchange, send or hold money. See the <a href="../terms/">terms of use</a>.</p>
+
+    <h3>How often do the rates update?</h3>
+    <p>When you open the app, at most every six hours, if you are online. The rates are kept on your phone, and a set is built into the app, so it works offline.</p>
+
+    <h3>What does the &asymp; sign mean?</h3>
+    <p>The rates on your phone are more than a week old, usually because it has been offline. It goes away once the app gets new rates.</p>
+
+    <h3>I can&rsquo;t hear the tick.</h3>
+    <p>The tick follows the silent switch, so it is silent in silent mode. Its volume is also on the feel settings page, where zero turns it off.</p>
+
+    <h3>The rings and scales don&rsquo;t keep spinning.</h3>
+    <p>With Reduce Motion turned on in your iPhone&rsquo;s Accessibility settings, they stop where you let go. The friction settings on the feel settings page also change how long they coast.</p>
+
+    <h3>Does it collect my data?</h3>
+    <p>No. There is no account, no ads and no tracking. See the <a href="../privacy/">privacy policy</a>.</p>
+  </main>
+
+  <footer>
+    <p>spinnywinny &middot; <a href="../terms/">Terms of use</a></p>
+  </footer>
+</div>
+</body>
+</html>
